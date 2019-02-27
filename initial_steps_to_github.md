@@ -13,9 +13,9 @@ GitHub Projekt einrichten
 
 Or from the command line
 
-git init
-git config --global core.excludesFile .gitignore
-git add --all
-git commit -m "initial commit before first github push"
-git remote add origin https://github.com/janekkor/github-fessen.git
-git push -u origin master
+* `git init`
+* `git config --global core.excludesFile .gitignore`
+* `git add --all`
+* `git commit -m "initial commit before first github push"`
+* `git remote add origin https://github.com/janekkor/github-fessen.git`
+* `git push -u origin master`
